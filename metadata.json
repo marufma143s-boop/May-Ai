@@ -1,0 +1,6 @@
+{
+  "name": "Maya AI",
+  "description": "Autonomous human-like Android AI companion with bilingual Bengali/English voice conversation, real-time animated avatar with audio-driven lip sync, camera vision, Room memory, and device control tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

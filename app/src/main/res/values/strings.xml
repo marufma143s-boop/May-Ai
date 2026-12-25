@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Maya AI</string>
+    <string name="assistant_name">Maya</string>
+    <string name="assistant_tagline">Autonomous AI Companion</string>
+    <string name="notification_channel_name">Maya Assistant Service</string>
+    <string name="notification_channel_desc">Shows when Maya background assistant mode is active</string>
+    <string name="notification_active_title">Maya AI is active</string>
+    <string name="notification_active_text">Background companion ready. Tap to return or stop.</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_open">Open Maya</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_close_menu">Close navigation menu</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_microphone">Speak to Maya</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_camera_vision">Open Camera Vision</string>
+    <string name="cd_chat">Open Chat</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_avatar">Maya animated AI avatar</string>
+    <string name="cd_stop_speech">Stop speaking</string>
+    <string name="cd_pause_speech">Pause speaking</string>
+    <string name="cd_resume_speech">Resume speaking</string>
+    <string name="cd_toggle_avatar_mode">Switch avatar render mode</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_toggle_key_visibility">Toggle key visibility</string>
+</resources>
